@@ -1,0 +1,8 @@
+{
+  "execMap": {
+    "ts": "tsx"
+  },
+  "exec": "tsx src/index.ts",
+  "watch": ["src"],
+  "ignore": ["src/app/*"]
+}

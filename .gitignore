@@ -1,0 +1,36 @@
+# Build outputs
+output
+dist
+build
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Temporary and generated directories
+tmp
+temp
+
+# Misc
+.DS_Store
+.fleet
+.idea
+.vscode
+.private
+dev
+*.rest
+routes.json
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Auto-generated type declarations
+auto-imports.d.ts
+components.d.ts
+
+public/downloads
